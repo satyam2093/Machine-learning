@@ -1,0 +1,16 @@
+Company,Job,Degree,Salary_100K
+Google,Sale,Bachelors,0
+Google,Sale,Master,0
+Google,Manager,Bachelors,1
+Google,Manager,Master,1
+Google,Programmer,Master,0
+AbcPharma,Sale,Master,1
+AbcPharma,Programmer,Bachelors,0
+AbcPharma,Manager,Bachelors,0
+AbcPharma,Manager,Master,0
+Facebook,Sale,Bachelors,1
+Facebook,Sale,Master,1
+Facebook,Manager,Bachelors,1
+Facebook,Manager,Master,1
+Facebook,Programmer,Bachelors,1
+Facebook,Programmer,Master,1
